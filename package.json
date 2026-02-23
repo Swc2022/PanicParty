@@ -1,0 +1,14 @@
+{
+  "name": "party-panic",
+  "version": "1.0.0",
+  "description": "Party Panic — Multiplayer Minigame Madness",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-win": "npx electron-packager . PartyPanic --platform=win32 --arch=x64 --out=dist --overwrite --ignore=dist --ignore=server"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
